@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+Sitemap: https://app-lighter-dora.vercel.app/sitemap.xml

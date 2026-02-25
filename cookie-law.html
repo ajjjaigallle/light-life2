@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg" href="./favicon.svg">
+  <title>Blockchain UX Seminars – Practical Interface Design for Web3 |Lighter DEX</title>
+  <meta name="description" content="Learn how people actually interact with blockchain applications through hands-on seminars covering wallet flows, transaction states, error handling, and real interface patterns that work.">
+  <meta name="author" content="Hilova Dorasol">
+  <meta name="robots" content="index,follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://tools-static.wmflabs.org/cdnjs/ajax/libs/basscss/8.1.0/css/basscss.min.css">
+  <link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/jam-icons@2.0.0/css/jam.min.css">
+  <link href="./menu.css" rel="stylesheet">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+</head>
+<body>
+  <header>
+    <div class="hd-wrap">
+      <div class="hd-container">
+        <div class="hd-row1">
+          <div class="lg-holder">
+            <a href="./" class="lg-lnk"><img src="./image_gallery/logo.svg" alt="Hilova Dorasol" class="lg-img"></a>
+          </div>
+        </div>
+        <div class="hd-row2">
+          <div class="brand-txt">
+            <h1 class="comp-name">Hilova Dorasol</h1>
+            <p class="brand-tag">Blockchain interface seminars for the Wichita tech community</p>
+          </div>
+        </div>
+        <div class="hd-row3">
+          <nav class="main-nv" data-state="ready">
+            <a href="./" class="nv-itm">Home</a> <a href="./contact-department.html" class="nv-itm">Contact Us</a> <a href="./vision.html" class="nv-itm">About Us</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="policy-data">
+      <div>
+        <h1>Cookie Policy</h1>
+        <p><strong>Last Updated: October 29, 2025</strong></p>
+        <p>This Cookie Policy explains howLighter DEX ("we," "us," or "our") uses cookies and similar technologies when you visit our website at app-lighter-dora.vercel.app (the "Site"). This policy describes what cookies are, how we use them, the types of cookies we use, and how you can manage your cookie preferences.</p>
+        <h2>What Are Cookies</h2>
+        <p>Cookies are small text files that are placed on your device (computer, smartphone, tablet, or other electronic device) when you visit a website. Cookies are widely used to make websites work more efficiently and to provide information to website owners. They help us understand how visitors interact with our Site, improve user experience, and deliver relevant content.</p>
+        <h2>How We Use Cookies</h2>
+        <p>We use cookies for several purposes, including:</p>
+        <ul>
+          <li><strong>Essential Operations:</strong> To enable core functionality of the Site and ensure it works properly</li>
+          <li><strong>Performance and Analytics:</strong> To understand how visitors use our Site, which pages are most popular, and identify technical issues</li>
+          <li><strong>Functionality:</strong> To remember your preferences and settings to enhance your experience</li>
+          <li><strong>Security:</strong> To protect against fraudulent activity and improve the security of our Site</li>
+          <li><strong>Marketing:</strong> To deliver relevant advertisements and measure the effectiveness of our marketing campaigns</li>
+        </ul>
+        <h2>Types of Cookies We Use</h2>
+        <h3>Strictly Necessary Cookies</h3>
+        <p>These cookies are essential for the operation of our Site. They enable basic functions like page navigation, access to secure areas, and authentication. The Site cannot function properly without these cookies, and they cannot be disabled in our systems.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Cookie Name</th>
+              <th>Purpose</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>session_id</td>
+              <td>Maintains user session state</td>
+              <td>Session</td>
+            </tr>
+            <tr>
+              <td>security_token</td>
+              <td>Prevents cross-site request forgery</td>
+              <td>Session</td>
+            </tr>
+            <tr>
+              <td>cookie_consent</td>
+              <td>Stores your cookie preferences</td>
+              <td>1 year</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Performance and Analytics Cookies</h3>
+        <p>These cookies collect information about how visitors use our Site, such as which pages are visited most often and whether visitors receive error messages. All information collected by these cookies is aggregated and anonymous. We use this data to improve how our Site works.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Cookie Name</th>
+              <th>Purpose</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>analytics_id</td>
+              <td>Tracks visitor behavior and site usage</td>
+              <td>2 years</td>
+            </tr>
+            <tr>
+              <td>page_views</td>
+              <td>Counts page visits and unique visitors</td>
+              <td>30 days</td>
+            </tr>
+            <tr>
+              <td>bounce_tracking</td>
+              <td>Measures visitor engagement</td>
+              <td>30 minutes</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Functionality Cookies</h3>
+        <p>These cookies allow the Site to remember choices you make (such as your language preference or region) and provide enhanced, personalized features. They may also be used to provide services you have requested, such as watching a video or commenting on content.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Cookie Name</th>
+              <th>Purpose</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>user_preferences</td>
+              <td>Stores user settings and preferences</td>
+              <td>1 year</td>
+            </tr>
+            <tr>
+              <td>language_selection</td>
+              <td>Remembers language choice</td>
+              <td>1 year</td>
+            </tr>
+            <tr>
+              <td>display_mode</td>
+              <td>Saves display preferences</td>
+              <td>6 months</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Marketing and Targeting Cookies</h3>
+        <p>These cookies are used to deliver advertisements that are relevant to you and your interests. They are also used to limit the number of times you see an advertisement and help measure the effectiveness of advertising campaigns. These cookies remember that you have visited our Site and share this information with other organizations, such as advertisers.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Cookie Name</th>
+              <th>Purpose</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ad_tracking</td>
+              <td>Tracks ad impressions and clicks</td>
+              <td>90 days</td>
+            </tr>
+            <tr>
+              <td>conversion_pixel</td>
+              <td>Measures conversion events</td>
+              <td>90 days</td>
+            </tr>
+            <tr>
+              <td>retargeting_id</td>
+              <td>Enables retargeting campaigns</td>
+              <td>1 year</td>
+            </tr>
+          </tbody>
+        </table>
+        <h2>Third-Party Cookies</h2>
+        <p>In addition to our own cookies, we may use third-party cookies to report usage statistics, deliver advertisements, and provide enhanced functionality. These third parties include:</p>
+        <ul>
+          <li><strong>Analytics Providers:</strong> To help us understand Site traffic and usage patterns</li>
+          <li><strong>Advertising Networks:</strong> To deliver targeted advertisements across the internet</li>
+          <li><strong>Social Media Platforms:</strong> To enable social sharing features and track social media engagement</li>
+          <li><strong>Content Delivery Networks:</strong> To optimize content delivery and Site performance</li>
+        </ul>
+        <p>Please note that third-party cookies are subject to the respective privacy and cookie policies of these external services. We do not have control over these cookies.</p>
+        <h2>How to Manage Cookies</h2>
+        <h3>Browser Settings</h3>
+        <p>Most web browsers allow you to control cookies through their settings. You can set your browser to refuse cookies or delete certain cookies. Generally, you can manage cookie settings in the preferences or options menu of your browser. Please note that disabling cookies may affect the functionality of our Site and limit your ability to use certain features.</p>
+        <p>For information on how to manage cookies in popular browsers, please visit the following links:</p>
+        <ul>
+          <li><strong>Chrome:</strong> Visit the Chrome help pages</li>
+          <li><strong>Firefox:</strong> Visit the Firefox help pages</li>
+          <li><strong>Safari:</strong> Visit the Safari help pages</li>
+          <li><strong>Edge:</strong> Visit the Edge help pages</li>
+          <li><strong>Opera:</strong> Visit the Opera help pages</li>
+        </ul>
+        <h3>Cookie Preference Center</h3>
+        <p>When you first visit our Site, you may be presented with a cookie consent banner allowing you to accept or reject different categories of cookies. You can update your preferences at any time by accessing the cookie settings available on our Site.</p>
+        <h3>Opt-Out of Interest-Based Advertising</h3>
+        <p>You can opt out of interest-based advertising by visiting the following industry opt-out pages:</p>
+        <ul>
+          <li>Digital Advertising Alliance opt-out page</li>
+          <li>Network Advertising Initiative opt-out page</li>
+          <li>Your Online Choices (for users in Europe)</li>
+        </ul>
+        <p>Please note that opting out does not mean you will no longer receive advertisements; it means the advertisements you see will not be customized based on your interests.</p>
+        <h3>Do Not Track Signals</h3>
+        <p>Some browsers include a "Do Not Track" (DNT) feature that signals to websites that you do not want to have your online activity tracked. At this time, there is no industry standard for how to respond to DNT signals, and our Site does not currently respond to DNT browser signals.</p>
+        <h2>Mobile Device Identifiers</h2>
+        <p>When you access our Site through a mobile device, we may collect device identifiers and similar technologies for purposes similar to those described for cookies. You can manage these identifiers through your device settings:</p>
+        <ul>
+          <li><strong>iOS Devices:</strong> Navigate to Settings, then Privacy, then Advertising, and enable "Limit Ad Tracking"</li>
+          <li><strong>Android Devices:</strong> Navigate to Settings, then Google, then Ads, and enable "Opt out of Ads Personalization"</li>
+        </ul>
+        <h2>Web Beacons and Pixels</h2>
+        <p>In addition to cookies, we may use web beacons (also known as pixel tags or clear GIFs) on our Site and in our emails. Web beacons are tiny graphics with a unique identifier that are used to track online movements and email interactions. Unlike cookies, which are stored on your device, web beacons are embedded invisibly on web pages or emails.</p>
+        <p>We use web beacons to:</p>
+        <ul>
+          <li>Track which pages on our Site are visited</li>
+          <li>Measure the effectiveness of email campaigns</li>
+          <li>Compile statistics about Site usage and response rates</li>
+          <li>Recognize cookies and understand user behavior</li>
+        </ul>
+        <h2>Local Storage</h2>
+        <p>We may use local storage technologies, such as HTML5 local storage and IndexedDB, to store information on your device. Local storage is similar to cookies but can store larger amounts of data. We use local storage to enhance Site performance, remember your preferences, and provide a seamless user experience. You can clear local storage through your browser settings.</p>
+        <h2>Session Replay and Heatmapping</h2>
+        <p>We may use session replay and heatmapping tools to record and analyze user interactions with our Site. These tools help us understand how visitors navigate our Site, identify usability issues, and improve the overall user experience. Session replay technology may record mouse movements, clicks, scrolling, and typing (excluding sensitive information such as passwords and payment details). These recordings are used solely for internal analysis and optimization purposes.</p>
+        <h2>Cookie Duration</h2>
+        <p>Cookies can be classified by their duration:</p>
+        <ul>
+          <li><strong>Session Cookies:</strong> These are temporary cookies that expire when you close your browser. They are used to maintain your session as you navigate through our Site.</li>
+          <li><strong>Persistent Cookies:</strong> These cookies remain on your device for a specified period or until you delete them. They are used to remember your preferences and improve your experience on future visits.</li>
+        </ul>
+        <h2>Updates to This Cookie Policy</h2>
+        <p>We may update this Cookie Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. We will post the updated policy on this page with a new "Last Updated" date. We encourage you to review this Cookie Policy periodically to stay informed about how we use cookies and similar technologies.</p>
+        <p>If we make material changes to this Cookie Policy, we may notify you by prominently posting a notice on our Site or by sending you an email notification if you have provided your email address to us.</p>
+        <h2>Contact Us</h2>
+        <p>If you have any questions, concerns, or requests regarding this Cookie Policy or our use of cookies, please contact us:</p>
+        <p><strong>Hilova Dorasol</strong><br>
+        221 S Broadway St STE 600<br>
+        Wichita, KS 67202<br>
+        United States</p>
+        <p><strong>Phone:</strong> +19175122746<br>
+        <strong>Email:</strong> support@app-lighter-dora.vercel.app</p>
+        <h2>Additional Resources</h2>
+        <p>For more information about cookies and online privacy, you may find the following resources helpful:</p>
+        <ul>
+          <li>All About Cookies - A comprehensive guide to cookies and online privacy</li>
+          <li>Your browser's help documentation for managing cookies and privacy settings</li>
+          <li>Industry organizations that provide information about online advertising and privacy</li>
+        </ul>
+        <hr>
+        <p><em>By continuing to use our Site, you acknowledge that you have read and understood this Cookie Policy and consent to our use of cookies as described herein, subject to your cookie preferences.</em></p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="ft-wrap">
+      <div class="ft-container">
+        <div class="ft-top">
+          <div class="ft-info-block">
+            <div class="ft-contact">
+              <h3 class="ft-heading">Get in Touch</h3>
+              <p class="ft-addr">221 S Broadway St STE 600, Wichita, KS 67202, United States</p>
+              <p class="ft-ph">Phone: <a href="tel:+19175122746">+1 917-512-2746</a></p>
+              <p class="ft-em">Email: <a href="mailto:support@app-lighter-dora.vercel.app">support@app-lighter-dora.vercel.app</a></p>
+            </div>
+          </div>
+          <div class="ft-coverage">
+            <h3 class="ft-heading">Service Area</h3>
+            <p class="ft-area-txt">We provide blockchain UX education and seminar programs throughout the Wichita metropolitan area and surrounding Kansas communities. Our focus is on delivering practical, hands-on learning experiences that address the real challenges developers and designers face when building Web3 interfaces.</p>
+          </div>
+        </div>
+        <div class="ft-divider"></div>
+        <div class="ft-bottom">
+          <nav class="ft-nv">
+            <a href="./cookie-law.html" class="ft-lnk">Cookie Policy</a> <a href="./privacy-compliance.html" class="ft-lnk">Privacy Policy</a>
+          </nav>
+          <p class="ft-copy">© 2026Lighter DEX. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="ck-popup" id="cookieBox" data-visible="false">
+    <div class="ck-content">
+      <h3 class="ck-ttl">Cookie Preferences</h3>
+      <p class="ck-desc">We use cookies to improve your experience. Choose your preferences below.</p>
+      <div class="ck-options">
+        <label class="ck-opt" data-level="essential"><input type="checkbox" class="ck-chk" checked disabled> <span class="ck-lbl">Essential</span></label> <label class="ck-opt" data-level="analytics"><input type="checkbox" class="ck-chk" id="ckAnalytics"> <span class="ck-lbl">Analytics</span></label> <label class="ck-opt" data-level="marketing"><input type="checkbox" class="ck-chk" id="ckMarketing"> <span class="ck-lbl">Marketing</span></label>
+      </div>
+      <div class="ck-btns">
+        <button class="ck-btn ck-accept" id="ckAccept">Accept Selected</button> <button class="ck-btn ck-decline" id="ckDecline">Decline All</button>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function() {
+  var consentData = {
+  ad_storage: 'denied',
+  analytics_storage: 'denied',
+  ad_personalization: 'denied',
+  ad_user_data: 'denied'
+  };
+  function validate() {
+  var stored = sessionStorage.getItem('cookie_consent_state');
+  if (stored) {
+  return true;
+  }
+  return false;
+  }
+  function persist(level) {
+  var timestamp = new Date().getTime();
+  var dataString = timestamp + '|' + level;
+  sessionStorage.setItem('cookie_consent_state', dataString);
+  if (level === 'all') {
+  consentData.analytics_storage = 'granted';
+  consentData.ad_storage = 'granted';
+  consentData.ad_personalization = 'granted';
+  consentData.ad_user_data = 'granted';
+  } else if (level === 'analytics') {
+  consentData.analytics_storage = 'granted';
+  } else if (level === 'none') {
+  consentData.ad_storage = 'denied';
+  consentData.analytics_storage = 'denied';
+  consentData.ad_personalization = 'denied';
+  consentData.ad_user_data = 'denied';
+  }
+  }
+  function reveal() {
+  var popup = document.getElementById('cookieBox');
+  if (popup) {
+  popup.setAttribute('data-visible', 'true');
+  }
+  }
+  function hidePopup() {
+  var popup = document.getElementById('cookieBox');
+  if (popup) {
+  popup.setAttribute('data-visible', 'false');
+  setTimeout(function() {
+  popup.style.display = 'none';
+  }, 400);
+  }
+  }
+  function handleAccept() {
+  var analyticsChecked = document.getElementById('ckAnalytics').checked;
+  var marketingChecked = document.getElementById('ckMarketing').checked;
+  if (analyticsChecked && marketingChecked) {
+  persist('all');
+  } else if (analyticsChecked) {
+  persist('analytics');
+  } else {
+  persist('none');
+  }
+  hidePopup();
+  }
+  function handleDecline() {
+  persist('none');
+  hidePopup();
+  }
+  if (!validate()) {
+  setTimeout(function() {
+  reveal();
+  }, 770);
+  }
+  document.addEventListener('DOMContentLoaded', function() {
+  var acceptBtn = document.getElementById('ckAccept');
+  var declineBtn = document.getElementById('ckDecline');
+  if (acceptBtn) {
+  acceptBtn.addEventListener('click', handleAccept);
+  }
+  if (declineBtn) {
+  declineBtn.addEventListener('click', handleDecline);
+  }
+  });
+  })();
+  </script>
+</body>
+</html>
